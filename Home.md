@@ -1,1 +1,1 @@
-Welcome to the TephraRapid-CN wiki!
+少女翻译中
